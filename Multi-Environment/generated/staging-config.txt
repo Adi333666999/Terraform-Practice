@@ -1,0 +1,5 @@
+app=notes
+environment=staging
+instance_type=t3.small
+port=5000
+managed_by=terraform
