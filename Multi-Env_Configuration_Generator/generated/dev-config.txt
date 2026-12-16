@@ -1,0 +1,7 @@
+app=notes
+environment=dev
+instance_type=t3.micro
+port=5000
+replicas=1
+debug=true
+managed_by=terraform
